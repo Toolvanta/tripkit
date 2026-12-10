@@ -6,7 +6,7 @@ export const site: SiteConfig = {
   name: "Travel and Umrah",
   tagline: "Free Travel and Umrah tools that run in your browser",
   description: "Travel and Umrah for travellers from Pakistan, Hajj and Umrah pilgrims: Hajj/Umrah cost estimator, Umrah packing checklist, Visa requirement checker (Pakistani passport), Travel document checklist, Airline baggage allowance lookup, Flight time and timezone calculator, Trip budget planner, Packing list generator, Umrah itinerary planner, Pakistan Railways fare estimator, Motorway toll and distance calculator, UAE overstay fine calculator, Hotel night split calculator, SIM/data plan comparison, Northern areas trip planner, Schengen 90/180 calculator, Travel insurance days calculator, Currency cash per day planner. Free tools that run in your browser — your files never leave your device.",
-  url: "https://tripkit.netlify.app",
+  url: "https://toolvanta-tripkit.netlify.app",
   theme: { accent: "#7beae5" },
   tools: [
     { slug: "", name: "Hajj/Umrah cost estimator", description: "Hajj/Umrah cost estimator — Package and personal costs. Free, private and works in your browser; nothing is uploaded." },

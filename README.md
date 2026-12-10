@@ -1,4 +1,4 @@
-# Travel and Umrah (tripkit.netlify.app)
+# Travel and Umrah (toolvanta-tripkit.netlify.app)
 
 Travel and Umrah is a travel planning site for people travelling from Pakistan, with a strong focus on Umrah and Hajj pilgrims: cost estimates, packing lists, itineraries, visa and stay rules, baggage, budgets and trips inside Pakistan. It reads like a calm travel magazine with working tools inside it, and every rule, fine and fare is shown with its official source and a "last checked" date. This README is the build prompt: an AI agent handed only this file must be able to build the site to a high standard.
 
@@ -7,9 +7,9 @@ Travel and Umrah is a travel planning site for people travelling from Pakistan, 
 | Item | Value |
 |---|---|
 | Folder | `.` (repo root) |
-| Live URL | https://tripkit.netlify.app |
+| Live URL | https://toolvanta-tripkit.netlify.app |
 | Category | F. Everyday, Student & Urdu |
-| Sister projects | Everyday Calculators (dailycalc.netlify.app), Student Tools (studentkit.netlify.app), Urdu Tools (urdukit.netlify.app) |
+| Sister projects | Everyday Calculators (toolvanta-dailycalc.netlify.app), Student Tools (toolvanta-studentkit.netlify.app), Urdu Tools (urdukit.netlify.app) |
 | Local dev port | 4194 (`npm run dev`, http://localhost:4194) |
 | Tools ready | 0 of 18 finished, 18 coming soon (the live site shows a coming-soon page) |
 | Audience 1: Umrah and Hajj pilgrims | Families from Pakistan, often with elderly parents, planning a first Umrah or a Hajj under the government or private scheme: what it will cost in total, what to pack, how to split days between Makkah and Madinah. Many read Urdu first and plan on a phone with a travel agent's quote in hand. |
@@ -20,7 +20,7 @@ Travel and Umrah is a travel planning site for people travelling from Pakistan, 
 
 ## 2. Prompt for the AI agent
 
-You are building Travel and Umrah, a static Next.js site at tripkit.netlify.app with 18 travel tools for people travelling from Pakistan: Hajj and Umrah cost, packing and itinerary tools; visa, Schengen, overstay and insurance-day tools; baggage and flight-time tools; budgets, currency, hotel splits and SIM plans; and Pakistan Railways, motorway and northern-areas planners. None is built yet. Build all 18, give the site its own magazine identity, ship it in eleven languages and make every page rank.
+You are building Travel and Umrah, a static Next.js site at toolvanta-tripkit.netlify.app with 18 travel tools for people travelling from Pakistan: Hajj and Umrah cost, packing and itinerary tools; visa, Schengen, overstay and insurance-day tools; baggage and flight-time tools; budgets, currency, hotel splits and SIM plans; and Pakistan Railways, motorway and northern-areas planners. None is built yet. Build all 18, give the site its own magazine identity, ship it in eleven languages and make every page rank.
 
 Your users are planning something important and often costly, and many are anxious. A son in Rawalpindi planning his parents' first Umrah. A driver in Dubai who must not overstay. A student flying to Germany who must count Schengen days. A family of six going to Skardu by road. They need clear answers, printable lists and honest limits. Many read Urdu first and use a phone.
 
@@ -818,4 +818,4 @@ Lengths counted in characters, shown in brackets.
 - [ ] Lighthouse 95+ in all categories on home and three tool routes.
 - [ ] About, contact, privacy, cookie policy, terms, disclaimer (travel and immigration information is not legal advice) and sponsors pages live; sponsor list on every tool page.
 - [ ] Two blog posts and the featured Umrah guide published with verified facts.
-- [ ] Deployed to https://tripkit.netlify.app and checked by hand on a phone.
+- [ ] Deployed to https://toolvanta-tripkit.netlify.app and checked by hand on a phone.
